@@ -1,0 +1,8 @@
+# only for the optional tools (not needed to run the talk)
+# tools/make_audio.py, tools/mix_audio.py: also need ffmpeg on PATH
+numpy
+scipy
+pillow
+# tools/cutout.py (background removal for the generated images)
+rembg
+onnxruntime
